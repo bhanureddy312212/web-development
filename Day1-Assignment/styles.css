@@ -1,0 +1,37 @@
+body {
+    background: lightcyan;
+    font-family: Arial;
+    padding: some space;
+    margin: some space;
+}
+h1 {
+    color: orange;
+    font-size: large;
+    margin-bottom: small;
+}
+p, a {
+    color: palevioletred;
+    margin-bottom: small;
+}
+img {
+    width: medium;
+    border-radius: small;
+    margin-top: small;
+    margin-bottom: small;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: tiny;
+    margin-top: small;
+}
+input, textarea {
+    padding: tiny;
+}
+button {
+    padding: small;
+    background: orange;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

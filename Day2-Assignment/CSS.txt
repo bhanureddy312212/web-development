@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+}
+header, footer {
+  background-color: darkslategray;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+nav {
+  background-color: gray;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+nav a:hover {
+  color: yellow;
+}
+section {
+  padding: 80px 20px 20px;
+  background-color: whitesmoke;
+}
+article {
+  margin: 15px 0;
+  padding: 10px;
+  border: 2px solid lightgray;
+  background-color: white;
+  border-bottom: 1px solid gray;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+table, th, td {
+  border: 1px solid black;
+}
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+.schedule tr:nth-child(even) {
+  background-color: lightgray;
+}
+form input, form textarea, form select, form button {
+  margin: 5px 0;
+  padding: 8px;
+  width: 250px;
+  max-width: 100%;
+  display: block;
+}
+form button {
+  background-color: darkslategray;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+form button:hover {
+  background-color: dimgray;
+}
+form input:focus, form textarea:focus {
+  border: 2px solid blue;
+}
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
