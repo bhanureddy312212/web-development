@@ -1,0 +1,241 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: white;
+  color: black;
+}
+
+header {
+  background: navy;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+header .logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.hero {
+  background: linear-gradient(135deg, lightblue, blue);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.cta {
+  display: inline-block;
+  background: red;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.blog {
+  background: lavender;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.blog-grid article {
+  background: white;
+  border: 2px solid lightgray;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.about {
+  background: honeydew;
+  color: black;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+.about table, .about th, .about td {
+  border: 1px solid gray;
+}
+
+.about th, .about td {
+  padding: 10px;
+  text-align: left;
+}
+
+.skills {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.skill {
+  margin: 10px 0;
+}
+
+.skill-name {
+  font-weight: bold;
+}
+
+.skill-bar {
+  background: lightgray;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 14px;
+}
+
+.skill-progress {
+  background: linear-gradient(90deg, red, blue);
+  height: 100%;
+  width: 0;
+  transition: width 1s ease;
+}
+
+.faq {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.faq-question {
+  background: white;
+  border: 1px solid gray;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.faq-answer {
+  background: white;
+  border: 1px solid gray;
+  border-top: none;
+  padding: 10px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  border-radius: 0 0 10px 10px;
+}
+
+.contact {
+  background: lightyellow;
+  color: black;
+  padding: 40px 20px;
+}
+
+.contact form {
+  background: white;
+  padding: 20px;
+  border: 2px solid lightgray;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact input,
+.contact textarea,
+.contact select {
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  background: white;
+}
+
+.contact button {
+  background: red;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer {
+  background: darkslategray;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.slider {
+  position: relative;
+  max-width: 800px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.slider button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: navy;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.slider .prev {
+  left: 10px;
+}
+
+.slider .next {
+  right: 10px;
+}
+
+.blog-grid img,
+.about img,
+.slider img,
+#file-preview {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background: white;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
