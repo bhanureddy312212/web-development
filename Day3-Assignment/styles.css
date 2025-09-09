@@ -1,0 +1,148 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: black;
+}
+
+header {
+  background-color: navy;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+header .logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.hero {
+  background-color: lightblue;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.hero img {
+  width: 300px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  background-color: white;
+}
+
+.cta {
+  display: inline-block;
+  background-color: red;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.blog {
+  background-color: lavender;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.blog-grid article {
+  background-color: white;
+  border: 2px solid lightgray;
+  padding: 15px;
+}
+
+.blog-grid img {
+  width: 300px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  background-color: white;
+}
+
+.about {
+  background-color: honeydew;
+  color: black;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+.about table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.about table, .about th, .about td {
+  border: 1px solid gray;
+}
+
+.about th, .about td {
+  padding: 10px;
+  text-align: left;
+}
+
+.contact {
+  background-color: lightyellow;
+  color: black;
+  padding: 40px 20px;
+}
+
+.contact form {
+  background-color: white;
+  padding: 20px;
+  border: 2px solid lightgray;
+  max-width: 500px;
+  margin: auto;
+}
+
+footer {
+  background-color: darkslategray;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

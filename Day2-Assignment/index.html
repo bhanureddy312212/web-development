@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Personal Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>My Personal Blog</h1>
+</header>
+<nav>
+  <a href="home.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+<section>
+  <h2>Welcome to My Blog</h2>
+  <article>
+    <h3>Post 1</h3>
+    <p>This is the first blog post.</p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/-7QJkDFnzUo?si=vESkA6VDG4eMTpnc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </article>
+  <article>
+    <h3>Post 2</h3>
+    <p>This is the second blog post.</p>
+  </article>
+  <h3>My Media</h3>
+  <video width="320" height="180" controls>
+    <source src="video/krishna_video.mp4" type="video/mp4">
+  </video>
+  <br>
+  <audio controls>
+    <source src="audio/krishna_ringtone.mp3" type="audio/mpeg">
+  </audio>
+</section>
+<section>
+  <h2>About Me</h2>
+  <img src="krishna.jpg" width="120" alt="God photo">
+  <h3>My Skills</h3>
+  <table>
+    <tr><th>Skill</th><th>Rating (1–5)</th></tr>
+    <tr><td>HTML</td><td>5</td></tr>
+    <tr><td>CSS</td><td>4</td></tr>
+    <tr><td>JavaScript</td><td>3</td></tr>
+  </table>
+  <h3>Weekly Study Schedule</h3>
+  <table class="schedule">
+    <tr>
+      <th>Subject</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+    </tr>
+    <tr>
+      <td>HTML</td><td>✔</td><td></td><td>✔</td><td></td><td>✔</td>
+    </tr>
+    <tr>
+      <td>CSS</td><td></td><td>✔</td><td></td><td>✔</td><td></td>
+    </tr>
+    <tr>
+      <td>JavaScript</td><td></td><td></td><td>✔</td><td></td><td>✔</td>
+    </tr>
+  </table>
+</section>
+<section>
+  <h2>Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Name" required><br>
+    <input type="email" placeholder="Email" required><br>
+    <input type="text" placeholder="Subject"><br>
+    <textarea placeholder="Message"></textarea><br>
+    Gender:
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female <br>
+    Interests:
+    <input type="checkbox"> News
+    <input type="checkbox"> Updates
+    <input type="checkbox"> Tutorials <br>
+    <label>How did you hear about me?</label>
+    <select>
+      <option>Friend</option>
+      <option>Social Media</option>
+      <option>Google Search</option>
+    </select><br>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+<footer>
+  <p>&copy; 2025 My Personal Blog</p>
+</footer>
+</body>
+</html>
