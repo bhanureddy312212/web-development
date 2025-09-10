@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day5 JS Practice & To-Do App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1 id="main-heading">JS Practice & To-Do App by Bhanu Prakash Reddy</h1>
+  <button id="change-heading-btn">Change Heading</button>
+</header>
+
+<main>
+  <section id="arrays-objects">
+    <h2>Arrays & Objects</h2>
+    <button id="show-students-btn">Show Students (loop)</button>
+    <ul id="students-list"></ul>
+    <button id="show-student-object-btn">Show Student Object</button>
+    <div id="student-object-output"></div>
+  </section>
+
+  <section id="dom-practice">
+    <h2>DOM Practice</h2>
+    <button id="toggle-image-btn">Toggle Image</button>
+    <img id="toggle-img" src="my-fav-pic.jfif" alt="Bhanu Prakash Reddy">
+    <div id="dynamic-list">
+      <input id="item-input" placeholder="New item">
+      <button id="add-item-btn">Add Item</button>
+      <ul id="items-list"></ul>
+    </div>
+  </section>
+
+  <section id="events-practice">
+    <h2>Events Practice</h2>
+    <div id="hover-box" tabindex="0">Hover or focus me</div>
+    <form id="contact-form">
+      <input id="name" placeholder="Name">
+      <input id="email" placeholder="Email">
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section id="todo-app">
+    <h2>To-Do List App</h2>
+    <form id="todo-form">
+      <input id="todo-input" placeholder="Complete your task, Bhanu">
+      <button type="submit">Add</button>
+    </form>
+    <div id="filters">
+      <button class="filter-btn" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+    <ul id="todo-list"></ul>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
